@@ -194,7 +194,7 @@ private fun HomeWidgetsAndAppsPage(
             modifier = Modifier.fillMaxWidth()
         ) {
             QuickGlassPill(
-                label = selectedAccent.displayName,
+                label = accent.displayName,
                 icon = Icons.Rounded.Palette,
                 accent = accent,
                 performanceMode = performanceMode,
