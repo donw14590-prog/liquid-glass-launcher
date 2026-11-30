@@ -44,3 +44,4 @@ dependencies {
     // Coil for smooth bitmap/wallpaper loading
     implementation("io.coil-kt:coil-compose:2.7.0")
 }
+implementation("com.google.accompanist:accompanist-drawablepainter:0.36.0")
